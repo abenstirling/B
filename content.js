@@ -14,7 +14,10 @@
     [aria-label="Grok actions"], [aria-label="New message"] { display: none !important; }
     [data-testid="like"], [data-testid="unlike"],
     [data-testid="retweet"], [data-testid="unretweet"],
-    [data-testid="reply"], [data-testid="analyticsButton"] { display: none !important; }
+    [data-testid="reply"], [data-testid="analyticsButton"],
+    [data-testid="bookmark"],
+    a[aria-label*="View post analytics"],
+    button[aria-label="Share post"] { display: none !important; }
     a[href$="/likes"], a[href$="/retweets"],
     a[href$="/retweets/with_comments"] { display: none !important; }
     a[href$="/followers"], a[href$="/following"],
